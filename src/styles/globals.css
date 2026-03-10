@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-cormorant: 'Cormorant Garamond', Georgia, serif;
+  --font-inter: 'Inter', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream text-charcoal font-sans antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+
+  /* Focus visible styles */
+  *:focus-visible {
+    @apply outline-none ring-2 ring-gold ring-offset-2;
+  }
+}
+
+@layer utilities {
+  .label {
+    @apply font-sans text-[11px] font-medium uppercase tracking-[0.2em] text-stone;
+  }
+
+  .prose-mute {
+    @apply max-w-[65ch] mx-auto;
+  }
+
+  .prose-mute p {
+    @apply mb-6 leading-relaxed text-[17px] text-charcoal/80;
+  }
+
+  .prose-mute h2 {
+    @apply font-serif text-4xl mt-12 mb-4 font-normal;
+  }
+
+  .prose-mute h3 {
+    @apply font-serif text-2xl mt-8 mb-3 font-normal;
+  }
+
+  .prose-mute blockquote {
+    @apply border-l-2 border-gold pl-6 my-8 font-serif italic text-2xl text-charcoal/70;
+  }
+
+  .prose-mute img {
+    @apply w-full my-10 object-cover;
+  }
+}
